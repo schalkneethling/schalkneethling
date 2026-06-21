@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [How To Think About Unit Tests, With Vitest](https://schalkneethling.com/posts/the-basics-of-unit-testing-with-vitest/)
+
+A practical guide to thinking about what to test and why, using Vitest as my tool of choice. Covers the happy path, conditionals, purity, and the limits of code coverage as a measure of test quality.
+
+Sunday, June 21, 2026
+
 ### [css-expect: browser-backed unit tests for CSS custom functions](https://schalkneethling.com/posts/introducing-css-expect-unit-testing-css-functions-in-the-browser/)
 
 css-expect enables you to write unit tests for your CSS @functions using the browser engine itself as the source of truth.
@@ -29,12 +35,6 @@ Monday, June 1, 2026
 The first beta of the Stylelint plugin for CSS Property Type Validator brings typed custom property validation directly into your existing CSS linting workflow.
 
 Friday, May 29, 2026
-
-### [Live Page Content Updates with Supabase Realtime and Web Sockets](https://schalkneethling.com/posts/live-page-content-updates-with-supabase-realtime-and-web-sockets/)
-
-How to use Supabase Realtime and Web Sockets to live-update page content in a single-page app.
-
-Thursday, May 28, 2026
 <!-- /blog posts -->
 
 <!--
