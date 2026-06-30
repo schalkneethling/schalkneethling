@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Contributing a Calavera integration](https://schalkneethling.com/posts/contributing-a-calavera-integration/)
+
+Project Calavera is a CLI tool that scaffolds linters, formatters, AI tooling, and common project infrastructure for web projects. Calavera ❤️ Vite. This post walks through the full contribution path for a new integration, using the Varlock PR as a concrete example.
+
+Tuesday, June 30, 2026
+
 ### [How To Think About Unit Tests, With Vitest](https://schalkneethling.com/posts/the-basics-of-unit-testing-with-vitest/)
 
 A practical guide to thinking about what to test and why, using Vitest as my tool of choice. Covers the happy path, conditionals, purity, and the limits of code coverage as a measure of test quality.
@@ -29,12 +35,6 @@ Monday, June 8, 2026
 CSS @property has been Baseline for almost two years, but most existing projects still do not use it. A small experiment in the CSS Property Type Validator generates a reviewable first draft of @property registrations from the custom properties you already have.
 
 Monday, June 1, 2026
-
-### [Introducing the CSS Property Type Validator Stylelint Plugin](https://schalkneethling.com/posts/introducing-the-css-property-type-validator-stylelint-plugin/)
-
-The first beta of the Stylelint plugin for CSS Property Type Validator brings typed custom property validation directly into your existing CSS linting workflow.
-
-Friday, May 29, 2026
 <!-- /blog posts -->
 
 <!--
