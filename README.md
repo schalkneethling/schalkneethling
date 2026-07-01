@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Unicode character class escapes. A Hidden JavaScript Superpower](https://schalkneethling.com/posts/unicode-character-class-escapes-a-javascript-hidden-superpower/)
+
+Unicode character class escapes turn regular expressions from English-only ASCII tools into something that understands the whole of human writing. A look at how `\p{L}`, `\p{N}`, `\p{Sc}`, and the `v` flag's properties of strings make this possible.
+
+Wednesday, July 1, 2026
+
 ### [Contributing a Calavera integration](https://schalkneethling.com/posts/contributing-a-calavera-integration/)
 
 Project Calavera is a CLI tool that scaffolds linters, formatters, AI tooling, and common project infrastructure for web projects. Calavera ❤️ Vite. This post walks through the full contribution path for a new integration, using the Varlock PR as a concrete example.
@@ -29,12 +35,6 @@ Friday, June 12, 2026
 CSS now has user-defined functions. No preprocessor, no JavaScript, but native @function with typed parameters, local variables, and conditional logic built right into your CSS.
 
 Monday, June 8, 2026
-
-### [Lowering the Barrier to CSS @property Adoption](https://schalkneethling.com/posts/lowering-the-barrier-to-css-atproperty-adoption/)
-
-CSS @property has been Baseline for almost two years, but most existing projects still do not use it. A small experiment in the CSS Property Type Validator generates a reviewable first draft of @property registrations from the custom properties you already have.
-
-Monday, June 1, 2026
 <!-- /blog posts -->
 
 <!--
