@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [You Might Not Need chalk Anymore](https://schalkneethling.com/posts/you-might-not-need-chalk-anymore/)
+
+Node.js now ships with util.styleText(), a built-in alternative to chalk for terminal text styling. Here is what it can do, when it is enough, and when you might still reach for a dependency.
+
+Thursday, July 2, 2026
+
 ### [Unicode character class escapes. A Hidden JavaScript Superpower](https://schalkneethling.com/posts/unicode-character-class-escapes-a-javascript-hidden-superpower/)
 
 Unicode character class escapes turn regular expressions from English-only ASCII tools into something that understands the whole of human writing. A look at how `\p{L}`, `\p{N}`, `\p{Sc}`, and the `v` flag's properties of strings make this possible.
@@ -29,12 +35,6 @@ Sunday, June 21, 2026
 css-expect enables you to write unit tests for your CSS @functions using the browser engine itself as the source of truth.
 
 Friday, June 12, 2026
-
-### [@function — Native Custom Functions in CSS](https://schalkneethling.com/posts/css-at-function-native-functions-in-css/)
-
-CSS now has user-defined functions. No preprocessor, no JavaScript, but native @function with typed parameters, local variables, and conditional logic built right into your CSS.
-
-Monday, June 8, 2026
 <!-- /blog posts -->
 
 <!--
