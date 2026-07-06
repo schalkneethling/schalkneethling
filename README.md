@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Because I Want It to Exist](https://schalkneethling.com/posts/because-i-want-it-to-exist/)
+
+It's been a while since I have listened to a talk and found a real connection with the speaker and what they were sharing. This streak was broken a couple of days ago when I listened to a talk by Ryo Lu at Cursor's Compile 26 conference.
+
+Sunday, July 5, 2026
+
 ### [You Might Not Need chalk Anymore](https://schalkneethling.com/posts/you-might-not-need-chalk-anymore/)
 
 Node.js now ships with util.styleText(), a built-in alternative to chalk for terminal text styling. Here is what it can do, when it is enough, and when you might still reach for a dependency.
@@ -29,12 +35,6 @@ Tuesday, June 30, 2026
 A practical guide to thinking about what to test and why, using Vitest as my tool of choice. Covers the happy path, conditionals, purity, and the limits of code coverage as a measure of test quality.
 
 Sunday, June 21, 2026
-
-### [css-expect: browser-backed unit tests for CSS custom functions](https://schalkneethling.com/posts/introducing-css-expect-unit-testing-css-functions-in-the-browser/)
-
-css-expect enables you to write unit tests for your CSS @functions using the browser engine itself as the source of truth.
-
-Friday, June 12, 2026
 <!-- /blog posts -->
 
 <!--
