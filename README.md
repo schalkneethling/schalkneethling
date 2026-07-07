@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Instantly Get Feature Specific Baseline Component Embed Code](https://schalkneethling.com/posts/get-baseline/)
+
+Search the web-features catalog, preview the baseline-status component, and generate the CDN or bundler snippet, all from one small web app.
+
+Tuesday, July 7, 2026
+
 ### [Because I Want It to Exist](https://schalkneethling.com/posts/because-i-want-it-to-exist/)
 
 It's been a while since I have listened to a talk and found a real connection with the speaker and what they were sharing. This streak was broken a couple of days ago when I listened to a talk by Ryo Lu at Cursor's Compile 26 conference.
@@ -29,12 +35,6 @@ Wednesday, July 1, 2026
 Project Calavera is a CLI tool that scaffolds linters, formatters, AI tooling, and common project infrastructure for web projects. Calavera ❤️ Vite. This post walks through the full contribution path for a new integration, using the Varlock PR as a concrete example.
 
 Tuesday, June 30, 2026
-
-### [How To Think About Unit Tests, With Vitest](https://schalkneethling.com/posts/the-basics-of-unit-testing-with-vitest/)
-
-A practical guide to thinking about what to test and why, using Vitest as my tool of choice. Covers the happy path, conditionals, purity, and the limits of code coverage as a measure of test quality.
-
-Sunday, June 21, 2026
 <!-- /blog posts -->
 
 <!--
