@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Throwing Confetti with CSS Random](https://schalkneethling.com/posts/throwing-confetti-with-css-random/)
+
+Throwing some confetti while exploring the CSS random() function through its specification and its current implementations, finding both the beauty and the pitfalls along the way.
+
+Monday, July 13, 2026
+
 ### [Instantly Get Feature Specific Baseline Component Embed Code](https://schalkneethling.com/posts/get-baseline/)
 
 Search the web-features catalog, preview the baseline-status component, and generate the CDN or bundler snippet, all from one small web app.
@@ -29,12 +35,6 @@ Thursday, July 2, 2026
 Unicode character class escapes turn regular expressions from English-only ASCII tools into something that understands the whole of human writing. A look at how `\p{L}`, `\p{N}`, `\p{Sc}`, and the `v` flag's properties of strings make this possible.
 
 Wednesday, July 1, 2026
-
-### [Contributing a Calavera integration](https://schalkneethling.com/posts/contributing-a-calavera-integration/)
-
-Project Calavera is a CLI tool that scaffolds linters, formatters, AI tooling, and common project infrastructure for web projects. Calavera ❤️ Vite. This post walks through the full contribution path for a new integration, using the Varlock PR as a concrete example.
-
-Tuesday, June 30, 2026
 <!-- /blog posts -->
 
 <!--
