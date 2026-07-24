@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [image-orientation: How CSS Solved the EXIF Rotation Problem](https://schalkneethling.com/posts/image-orientation-how-css-solved-the-exif-rotation-problem/)
+
+In 2012, EXIF orientation handling varied wildly across browsers and web services. The image orientation CSS specification has since standardized how browsers honor that data by default, but there are still edge cases that bite.
+
+Monday, July 13, 2026
+
 ### [Throwing Confetti with CSS Random](https://schalkneethling.com/posts/throwing-confetti-with-css-random/)
 
 Throwing some confetti while exploring the CSS random() function through its specification and its current implementations, finding both the beauty and the pitfalls along the way.
@@ -29,12 +35,6 @@ Sunday, July 5, 2026
 Node.js now ships with util.styleText(), a built-in alternative to chalk for terminal text styling. Here is what it can do, when it is enough, and when you might still reach for a dependency.
 
 Thursday, July 2, 2026
-
-### [Unicode character class escapes. A Hidden JavaScript Superpower](https://schalkneethling.com/posts/unicode-character-class-escapes-a-javascript-hidden-superpower/)
-
-Unicode character class escapes turn regular expressions from English-only ASCII tools into something that understands the whole of human writing. A look at how `\p{L}`, `\p{N}`, `\p{Sc}`, and the `v` flag's properties of strings make this possible.
-
-Wednesday, July 1, 2026
 <!-- /blog posts -->
 
 <!--
