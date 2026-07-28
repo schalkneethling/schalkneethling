@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Do We No Longer Care About the Code?](https://schalkneethling.com/posts/do-we-no-longer-care-about-the-code/)
+
+We do. We care about it differently. The attention that used to go into reading the code now goes into the specification, and into the deterministic checks that make non-deterministic tools dependable.
+
+Tuesday, July 28, 2026
+
 ### [image-orientation: How CSS Solved the EXIF Rotation Problem](https://schalkneethling.com/posts/image-orientation-how-css-solved-the-exif-rotation-problem/)
 
 In 2012, EXIF orientation handling varied wildly across browsers and web services. The image orientation CSS specification has since standardized how browsers honor that data by default, but there are still edge cases that bite.
@@ -29,12 +35,6 @@ Tuesday, July 7, 2026
 It's been a while since I have listened to a talk and found a real connection with the speaker and what they were sharing. This streak was broken a couple of days ago when I listened to a talk by Ryo Lu at Cursor's Compile 26 conference.
 
 Sunday, July 5, 2026
-
-### [You Might Not Need chalk Anymore](https://schalkneethling.com/posts/you-might-not-need-chalk-anymore/)
-
-Node.js now ships with util.styleText(), a built-in alternative to chalk for terminal text styling. Here is what it can do, when it is enough, and when you might still reach for a dependency.
-
-Thursday, July 2, 2026
 <!-- /blog posts -->
 
 <!--
