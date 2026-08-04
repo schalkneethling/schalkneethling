@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [The release process is part of the product](https://schalkneethling.com/posts/the-release-process-is-part-of-the-product/)
+
+A release is a product workflow. It has users, interfaces, failure states and recovery semantics. Automating eighteen packages onto trusted publishing took four prereleases to get right.
+
+Tuesday, August 4, 2026
+
 ### [Do We No Longer Care About the Code?](https://schalkneethling.com/posts/do-we-no-longer-care-about-the-code/)
 
 We do. We care about it differently. The attention that used to go into reading the code now goes into the specification, and into the deterministic checks that make non-deterministic tools dependable.
@@ -29,12 +35,6 @@ Monday, July 13, 2026
 Search the web-features catalog, preview the baseline-status component, and generate the CDN or bundler snippet, all from one small web app.
 
 Tuesday, July 7, 2026
-
-### [Because I Want It to Exist](https://schalkneethling.com/posts/because-i-want-it-to-exist/)
-
-It's been a while since I have listened to a talk and found a real connection with the speaker and what they were sharing. This streak was broken a couple of days ago when I listened to a talk by Ryo Lu at Cursor's Compile 26 conference.
-
-Sunday, July 5, 2026
 <!-- /blog posts -->
 
 <!--
