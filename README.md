@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [An MCP server for Ephemeral Pages](https://schalkneethling.com/posts/ephemeral-pages-mcp/)
+
+Ephemeral Pages is now available as a public MCP server. A look at what the new MCP specification stateless protocol core changed, and why this allowed me to add MCP support to the service.
+
+Monday, August 24, 2026
+
 ### [Introducing Ephemeral Pages Action v1](https://schalkneethling.com/posts/introducing-ephemeral-pages-action-v1/)
 
 Ephemeral Pages Action publishes a self-contained HTML document from a pull-request workflow and posts the temporary link back as a pull-request comment. Version 1.0.0 is now available.
@@ -27,12 +33,6 @@ Tuesday, July 28, 2026
 ### [image-orientation: How CSS Solved the EXIF Rotation Problem](https://schalkneethling.com/posts/image-orientation-how-css-solved-the-exif-rotation-problem/)
 
 In 2012, EXIF orientation handling varied wildly across browsers and web services. The image orientation CSS specification has since standardized how browsers honor that data by default, but there are still edge cases that bite.
-
-Monday, July 13, 2026
-
-### [Throwing Confetti with CSS Random](https://schalkneethling.com/posts/throwing-confetti-with-css-random/)
-
-Throwing some confetti while exploring the CSS random() function through its specification and its current implementations, finding both the beauty and the pitfalls along the way.
 
 Monday, July 13, 2026
 <!-- /blog posts -->
