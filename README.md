@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Figure, video, figcaption, and accessibility](https://schalkneethling.com/posts/figure-figcaption-video-and-accessibility/)
+
+What makes a video element accessible is captions, descriptions, and a transcript. When those are out of reach, what are the remaining options for giving a video element an accessible name?
+
+Wednesday, August 26, 2026
+
 ### [An MCP server for Ephemeral Pages](https://schalkneethling.com/posts/ephemeral-pages-mcp/)
 
 Ephemeral Pages is now available as a public MCP server. A look at what the new MCP specification stateless protocol core changed, and why this allowed me to add MCP support to the service.
@@ -29,12 +35,6 @@ Tuesday, August 4, 2026
 We do. We care about it differently. The attention that used to go into reading the code now goes into the specification, and into the deterministic checks that make non-deterministic tools dependable.
 
 Tuesday, July 28, 2026
-
-### [image-orientation: How CSS Solved the EXIF Rotation Problem](https://schalkneethling.com/posts/image-orientation-how-css-solved-the-exif-rotation-problem/)
-
-In 2012, EXIF orientation handling varied wildly across browsers and web services. The image orientation CSS specification has since standardized how browsers honor that data by default, but there are still edge cases that bite.
-
-Monday, July 13, 2026
 <!-- /blog posts -->
 
 <!--
