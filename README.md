@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Introducing WebDev Bench: A Coding-Agent Benchmark Judged on Web Platform Standards](https://schalkneethling.com/posts/introducing-webdev-bench/)
+
+WebDev Bench judges coding agents against the web platform's own standards, not visual fidelity or preference votes. Here is what the foundation phase built, what its first pilot found, and what comes next.
+
+Tuesday, September 8, 2026
+
 ### [Figure, video, figcaption, and accessibility](https://schalkneethling.com/posts/figure-figcaption-video-and-accessibility/)
 
 What makes a video element accessible is captions, descriptions, and a transcript. When those are out of reach, what are the remaining options for giving a video element an accessible name?
@@ -29,12 +35,6 @@ Monday, August 10, 2026
 A release is a product workflow. It has users, interfaces, failure states and recovery semantics. Automating eighteen packages onto trusted publishing took four prereleases to get right.
 
 Tuesday, August 4, 2026
-
-### [Do We No Longer Care About the Code?](https://schalkneethling.com/posts/do-we-no-longer-care-about-the-code/)
-
-We do. We care about it differently. The attention that used to go into reading the code now goes into the specification, and into the deterministic checks that make non-deterministic tools dependable.
-
-Tuesday, July 28, 2026
 <!-- /blog posts -->
 
 <!--
