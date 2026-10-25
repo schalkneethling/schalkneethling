@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Before Copying Someone Else's CLAUDE.md, Find the Style That Works for You](https://schalkneethling.com/posts/before-copying-someone-elses-claude-md/)
+
+How naming writing styles, and seeing one passage rewritten in each, helped me write CLAUDE.md instructions for how coding agents communicate with me.
+
+Sunday, October 25, 2026
+
 ### [Introducing WebDev Bench: A Coding-Agent Benchmark Judged on Web Platform Standards](https://schalkneethling.com/posts/introducing-webdev-bench/)
 
 WebDev Bench judges coding agents against the web platform's own standards, not visual fidelity or preference votes. Here is what the foundation phase built, what its first pilot found, and what comes next.
@@ -29,12 +35,6 @@ Monday, August 24, 2026
 Ephemeral Pages Action publishes a self-contained HTML document from a pull-request workflow and posts the temporary link back as a pull-request comment. Version 1.0.0 is now available.
 
 Monday, August 10, 2026
-
-### [The release process is part of the product](https://schalkneethling.com/posts/the-release-process-is-part-of-the-product/)
-
-A release is a product workflow. It has users, interfaces, failure states and recovery semantics. Automating eighteen packages onto trusted publishing took four prereleases to get right.
-
-Tuesday, August 4, 2026
 <!-- /blog posts -->
 
 <!--
