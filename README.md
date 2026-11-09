@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Searching Bookmarks by Purpose With Decision Models](https://schalkneethling.com/posts/haystack-search-with-jev/)
+
+I rarely remember the title of a link I saved, only what I needed it for. Haystack uses decision models such as Jev to search my bookmarks by purpose, not keywords.
+
+Monday, November 9, 2026
+
 ### [Before Copying Someone Else's CLAUDE.md, Find the Style That Works for You](https://schalkneethling.com/posts/before-copying-someone-elses-claude-md/)
 
 How naming writing styles, and seeing one passage rewritten in each, helped me write CLAUDE.md instructions for how coding agents communicate with me.
@@ -29,12 +35,6 @@ Wednesday, August 26, 2026
 Ephemeral Pages is now available as a public MCP server. A look at what the new MCP specification stateless protocol core changed, and why this allowed me to add MCP support to the service.
 
 Monday, August 24, 2026
-
-### [Introducing Ephemeral Pages Action v1](https://schalkneethling.com/posts/introducing-ephemeral-pages-action-v1/)
-
-Ephemeral Pages Action publishes a self-contained HTML document from a pull-request workflow and posts the temporary link back as a pull-request comment. Version 1.0.0 is now available.
-
-Monday, August 10, 2026
 <!-- /blog posts -->
 
 <!--
