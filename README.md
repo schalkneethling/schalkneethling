@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Moving bcd-embed to content-addressed publication](https://schalkneethling.com/posts/moving-bcd-embed-to-content-addressed-publication/)
+
+Two failed attempts to upload 125,640 objects led to a redesign in which each BCD release uploads only the few thousand objects that changed, each stored under the hash of its content.
+
+Thursday, November 19, 2026
+
 ### [Searching Bookmarks by Purpose With Decision Models](https://schalkneethling.com/posts/haystack-search-with-jev/)
 
 I rarely remember the title of a link I saved, only what I needed it for. Haystack uses decision models such as Jev to search my bookmarks by purpose, not keywords.
@@ -29,12 +35,6 @@ Tuesday, September 8, 2026
 What makes a video element accessible is captions, descriptions, and a transcript. When those are out of reach, what are the remaining options for giving a video element an accessible name?
 
 Wednesday, August 26, 2026
-
-### [An MCP server for Ephemeral Pages](https://schalkneethling.com/posts/ephemeral-pages-mcp/)
-
-Ephemeral Pages is now available as a public MCP server. A look at what the new MCP specification stateless protocol core changed, and why this allowed me to add MCP support to the service.
-
-Monday, August 24, 2026
 <!-- /blog posts -->
 
 <!--
