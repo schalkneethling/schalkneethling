@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [bcd-embed Beta: Browser Compatibility Tables for Any Page](https://schalkneethling.com/posts/bcd-embed-beta/)
+
+The first beta of bcd-embed is on npm. It is a web component that renders a browser compatibility table from MDN Browser Compatibility Data, backed by a free public API, and the beta is open for feedback, especially from people who use screen readers.
+
+Tuesday, November 24, 2026
+
 ### [Moving bcd-embed to content-addressed publication](https://schalkneethling.com/posts/moving-bcd-embed-to-content-addressed-publication/)
 
 Two failed attempts to upload 125,640 objects led to a redesign in which each BCD release uploads only the few thousand objects that changed, each stored under the hash of its content.
@@ -29,12 +35,6 @@ Sunday, October 25, 2026
 WebDev Bench judges coding agents against the web platform's own standards, not visual fidelity or preference votes. Here is what the foundation phase built, what its first pilot found, and what comes next.
 
 Tuesday, September 8, 2026
-
-### [Figure, video, figcaption, and accessibility](https://schalkneethling.com/posts/figure-figcaption-video-and-accessibility/)
-
-What makes a video element accessible is captions, descriptions, and a transcript. When those are out of reach, what are the remaining options for giving a video element an accessible name?
-
-Wednesday, August 26, 2026
 <!-- /blog posts -->
 
 <!--
