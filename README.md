@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [DecisionMachines3000: Ask Several Decision Models the Same Question](https://schalkneethling.com/posts/decisionmachines3000/)
+
+DecisionMachines3000 is an open source page for asking decision models such as Jev typed questions about text, data, or images, and comparing what each provider answers, question by question. You can deploy your own copy to Cloudflare.
+
+Friday, November 27, 2026
+
 ### [bcd-embed Beta: Browser Compatibility Tables for Any Page](https://schalkneethling.com/posts/bcd-embed-beta/)
 
 The first beta of bcd-embed is on npm. It is a web component that renders a browser compatibility table from MDN Browser Compatibility Data, backed by a free public API, and the beta is open for feedback, especially from people who use screen readers.
@@ -29,12 +35,6 @@ Monday, November 9, 2026
 How naming writing styles, and seeing one passage rewritten in each, helped me write CLAUDE.md instructions for how coding agents communicate with me.
 
 Sunday, October 25, 2026
-
-### [Introducing WebDev Bench: A Coding-Agent Benchmark Judged on Web Platform Standards](https://schalkneethling.com/posts/introducing-webdev-bench/)
-
-WebDev Bench judges coding agents against the web platform's own standards, not visual fidelity or preference votes. Here is what the foundation phase built, what its first pilot found, and what comes next.
-
-Tuesday, September 8, 2026
 <!-- /blog posts -->
 
 <!--
