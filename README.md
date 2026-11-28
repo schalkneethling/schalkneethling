@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Introducing jev-lint: An Experimental Semantic Code Linter](https://schalkneethling.com/posts/introducing-jev-lint-an-experimental-semantic-code-linter/)
+
+jev-lint is an experimental command line linter for HTML, JavaScript and TypeScript that reports where a comment, a name or a test title says something the code does not do. This post covers what it reports, how it works, and how often its findings are correct.
+
+Saturday, November 28, 2026
+
 ### [DecisionMachines3000: Ask Several Decision Models the Same Question](https://schalkneethling.com/posts/decisionmachines3000/)
 
 DecisionMachines3000 is an open source page for asking decision models such as Jev typed questions about text, data, or images, and comparing what each provider answers, question by question. You can deploy your own copy to Cloudflare.
@@ -29,12 +35,6 @@ Thursday, November 19, 2026
 I rarely remember the title of a link I saved, only what I needed it for. Haystack uses decision models such as Jev to search my bookmarks by purpose, not keywords.
 
 Monday, November 9, 2026
-
-### [Before Copying Someone Else's CLAUDE.md, Find the Style That Works for You](https://schalkneethling.com/posts/before-copying-someone-elses-claude-md/)
-
-How naming writing styles, and seeing one passage rewritten in each, helped me write CLAUDE.md instructions for how coding agents communicate with me.
-
-Sunday, October 25, 2026
 <!-- /blog posts -->
 
 <!--
