@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Registered Custom Properties: The Details of @property That Caught Me Out](https://schalkneethling.com/posts/registered-custom-properties-the-details-of-atproperty-that-caught-me-out/)
+
+What inherits false does, why registration makes custom properties animatable, how the @property specification is changing, and what my tests got wrong along the way.
+
+Monday, November 30, 2026
+
 ### [Introducing jev-lint: An Experimental Semantic Code Linter](https://schalkneethling.com/posts/introducing-jev-lint-an-experimental-semantic-code-linter/)
 
 jev-lint is an experimental command line linter for HTML, JavaScript and TypeScript that reports where a comment, a name or a test title says something the code does not do. This post covers what it reports, how it works, and how often its findings are correct.
@@ -29,12 +35,6 @@ Tuesday, November 24, 2026
 Two failed attempts to upload 125,640 objects led to a redesign in which each BCD release uploads only the few thousand objects that changed, each stored under the hash of its content.
 
 Thursday, November 19, 2026
-
-### [Searching Bookmarks by Purpose With Decision Models](https://schalkneethling.com/posts/haystack-search-with-jev/)
-
-I rarely remember the title of a link I saved, only what I needed it for. Haystack uses decision models such as Jev to search my bookmarks by purpose, not keywords.
-
-Monday, November 9, 2026
 <!-- /blog posts -->
 
 <!--
