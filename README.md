@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [A Whole Codebase in One Prompt: What I Learned Auditing a Project With SubQ Savant](https://schalkneethling.com/posts/a-whole-codebase-in-one-prompt-with-subq-savant/)
+
+I put an entire codebase into one prompt for SubQ Savant, a model with a 4-million-token context window, and asked it 12 kinds of questions. This post covers how the experiment worked, what a review of 28 findings showed, what it cost, and what went wrong.
+
+Wednesday, December 2, 2026
+
 ### [Registered Custom Properties: The Details of @property That Caught Me Out](https://schalkneethling.com/posts/registered-custom-properties-the-details-of-atproperty-that-caught-me-out/)
 
 What inherits false does, why registration makes custom properties animatable, how the @property specification is changing, and what my tests got wrong along the way.
@@ -29,12 +35,6 @@ Friday, November 27, 2026
 The first beta of bcd-embed is on npm. It is a web component that renders a browser compatibility table from MDN Browser Compatibility Data, backed by a free public API, and the beta is open for feedback, especially from people who use screen readers.
 
 Tuesday, November 24, 2026
-
-### [Moving bcd-embed to content-addressed publication](https://schalkneethling.com/posts/moving-bcd-embed-to-content-addressed-publication/)
-
-Two failed attempts to upload 125,640 objects led to a redesign in which each BCD release uploads only the few thousand objects that changed, each stored under the hash of its content.
-
-Thursday, November 19, 2026
 <!-- /blog posts -->
 
 <!--
