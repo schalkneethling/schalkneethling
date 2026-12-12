@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Property-Based Tests With fast-check: Turning a List of Examples Into a Rule](https://schalkneethling.com/posts/property-based-tests-with-fast-check/)
+
+Unit tests check the cases you thought of. Property-based tests with fast-check test the rule behind them; combined with mutation testing, they elevate your code quality.
+
+Friday, December 11, 2026
+
 ### [Property-Based UI Testing With Bombadil: Letting a Browser Look for Bugs](https://schalkneethling.com/posts/property-based-ui-testing-with-bombadil/)
 
 What property-based testing is, how Bombadil applies it to a running web UI, and how it compares to Playwright, mutation testing, and fast-check.
@@ -29,12 +35,6 @@ Monday, November 30, 2026
 jev-lint is an experimental command line linter for HTML, JavaScript and TypeScript that reports where a comment, a name or a test title says something the code does not do. This post covers what it reports, how it works, and how often its findings are correct.
 
 Saturday, November 28, 2026
-
-### [DecisionMachines3000: Ask Several Decision Models the Same Question](https://schalkneethling.com/posts/decisionmachines3000/)
-
-DecisionMachines3000 is an open source page for asking decision models such as Jev typed questions about text, data, or images, and comparing what each provider answers, question by question. You can deploy your own copy to Cloudflare.
-
-Friday, November 27, 2026
 <!-- /blog posts -->
 
 <!--
