@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [SubQ Savant Versus a Claude Agent With Search Tools: Findings, Cost, and Time](https://schalkneethling.com/posts/subq-savant-versus-a-claude-agent-with-search-tools/)
+
+I ran the same 12 questions on the same code through SubQ Savant's single large prompt and through a search-only Claude Code agent on two models. This post compares what each one found, what it cost, how long it took, and how far you can trust the review.
+
+Wednesday, December 16, 2026
+
 ### [Property-Based Tests With fast-check: Turning a List of Examples Into a Rule](https://schalkneethling.com/posts/property-based-tests-with-fast-check/)
 
 Unit tests check the cases you thought of. Property-based tests with fast-check test the rule behind them; combined with mutation testing, they elevate your code quality.
@@ -29,12 +35,6 @@ Wednesday, December 2, 2026
 What inherits false does, why registration makes custom properties animatable, how the @property specification is changing, and what my tests got wrong along the way.
 
 Monday, November 30, 2026
-
-### [Introducing jev-lint: An Experimental Semantic Code Linter](https://schalkneethling.com/posts/introducing-jev-lint-an-experimental-semantic-code-linter/)
-
-jev-lint is an experimental command line linter for HTML, JavaScript and TypeScript that reports where a comment, a name or a test title says something the code does not do. This post covers what it reports, how it works, and how often its findings are correct.
-
-Saturday, November 28, 2026
 <!-- /blog posts -->
 
 <!--
