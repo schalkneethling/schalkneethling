@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Five Things I Learned Writing Playwright ARIA Snapshots](https://schalkneethling.com/posts/five-things-i-learned-writing-playwright-aria-snapshots/)
+
+toMatchAriaSnapshot() checks roles, names, order, content, and counts in one readable assertion. This post covers the mistakes I made writing snapshots for a usermedia demo. Tested with Playwright 1.63.
+
+Sunday, December 20, 2026
+
 ### [SubQ Savant Versus a Claude Agent With Search Tools: Findings, Cost, and Time](https://schalkneethling.com/posts/subq-savant-versus-a-claude-agent-with-search-tools/)
 
 I ran the same 12 questions on the same code through SubQ Savant's single large prompt and through a search-only Claude Code agent on two models. This post compares what each one found, what it cost, how long it took, and how far you can trust the review.
@@ -29,12 +35,6 @@ Monday, December 7, 2026
 I put an entire codebase into one prompt for SubQ Savant, a model with a 4-million-token context window, and asked it 12 kinds of questions. This post covers how the experiment worked, what a review of 28 findings showed, what it cost, and what went wrong.
 
 Wednesday, December 2, 2026
-
-### [Registered Custom Properties: The Details of @property That Caught Me Out](https://schalkneethling.com/posts/registered-custom-properties-the-details-of-atproperty-that-caught-me-out/)
-
-What inherits false does, why registration makes custom properties animatable, how the @property specification is changing, and what my tests got wrong along the way.
-
-Monday, November 30, 2026
 <!-- /blog posts -->
 
 <!--
