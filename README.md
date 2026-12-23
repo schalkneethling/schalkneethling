@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [A Study of the <usermedia> Element: What It Changes About Camera and Microphone Permissions](https://schalkneethling.com/posts/a-study-of-the-usermedia-element/)
+
+The <usermedia> element replaces a getUserMedia() call with a button the browser paints and controls. This post shows how it behaves, what Chrome restricts, and where Firefox and Safari stand as of December 2026.
+
+Wednesday, December 23, 2026
+
 ### [Five Things I Learned Writing Playwright ARIA Snapshots](https://schalkneethling.com/posts/five-things-i-learned-writing-playwright-aria-snapshots/)
 
 toMatchAriaSnapshot() checks roles, names, order, content, and counts in one readable assertion. This post covers the mistakes I made writing snapshots for a usermedia demo. Tested with Playwright 1.63.
@@ -29,12 +35,6 @@ Friday, December 11, 2026
 What property-based testing is, how Bombadil applies it to a running web UI, and how it compares to Playwright, mutation testing, and fast-check.
 
 Monday, December 7, 2026
-
-### [A Whole Codebase in One Prompt: What I Learned Auditing a Project With SubQ Savant](https://schalkneethling.com/posts/a-whole-codebase-in-one-prompt-with-subq-savant/)
-
-I put an entire codebase into one prompt for SubQ Savant, a model with a 4-million-token context window, and asked it 12 kinds of questions. This post covers how the experiment worked, what a review of 28 findings showed, what it cost, and what went wrong.
-
-Wednesday, December 2, 2026
 <!-- /blog posts -->
 
 <!--
