@@ -6,6 +6,12 @@
 > You can [read and learn more](https://www.peterbe.com/plog/index-of-blog-posts-github-profile-page) on his blog. Thanks, Peter!
 
 <!-- blog posts -->
+### [Visualizers in Open Graph Cards Maker 0.4.0: Bring Your Own Card Design](https://schalkneethling.com/posts/visualizers-in-open-graph-cards-maker/)
+
+Open Graph Cards Maker 0.4.0 lets you plug in your own card design. This post covers how a visualizer works, and how API keys and AI subscriptions fit in when a visualizer uses AI.
+
+Saturday, December 26, 2026
+
 ### [A Study of the <usermedia> Element: What It Changes About Camera and Microphone Permissions](https://schalkneethling.com/posts/a-study-of-the-usermedia-element/)
 
 The <usermedia> element replaces a getUserMedia() call with a button the browser paints and controls. This post shows how it behaves, what Chrome restricts, and where Firefox and Safari stand as of December 2026.
@@ -29,12 +35,6 @@ Wednesday, December 16, 2026
 Unit tests check the cases you thought of. Property-based tests with fast-check test the rule behind them; combined with mutation testing, they elevate your code quality.
 
 Friday, December 11, 2026
-
-### [Property-Based UI Testing With Bombadil: Letting a Browser Look for Bugs](https://schalkneethling.com/posts/property-based-ui-testing-with-bombadil/)
-
-What property-based testing is, how Bombadil applies it to a running web UI, and how it compares to Playwright, mutation testing, and fast-check.
-
-Monday, December 7, 2026
 <!-- /blog posts -->
 
 <!--
